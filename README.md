@@ -1,6 +1,6 @@
 <img src="header.svg" alt="Mario Lončarić, third-year Computing student, TVZ Zagreb" width="100%">
 
-Third-year Computing student at TVZ in Zagreb (Software Engineering track). I expect to graduate in summer 2027. Most of what I build is in Java. On a team project I also wrote Python (FastAPI) and TypeScript (Next.js).
+Third-year Computing student at TVZ in Zagreb (Software Engineering). I expect to graduate in summer 2027. Most of what I build is in Java. On a team project I also wrote Python (FastAPI) and TypeScript (Next.js).
 
 ### Projects
 
@@ -13,7 +13,7 @@ A desktop app for librarians to manage books, members and loans, with an H2 data
 Java 25 · JavaFX · Maven · H2 · JDBC
 
 **Noir** · team project, team git commit · finished (03–06/2026)  
-A nightlife platform for Zagreb where guests book and pay for tickets and organisers publish events. Our team took 3rd place out of 18 at TVZ Mc2 2026. I worked on the FastAPI backend (event statuses as a state machine, the approval queue, the audit log) and on the Next.js frontend (the Creator Hub, ticket quantity at checkout). The repository is private.  
+A nightlife platform for Zagreb where guests book and pay for tickets and organisers publish events. Our team took 3rd place out of 18 at TVZ Mc2 2026. I worked on the FastAPI backend (the event status workflow as a state machine, the approval queue, the audit log) and on the Next.js frontend (the Creator Hub, ticket quantity at checkout). The repository is private.  
 Next.js · TypeScript · Python · FastAPI · SQLAlchemy · Docker Compose
 
 ### Now
